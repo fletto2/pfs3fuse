@@ -1,0 +1,8 @@
+# Build artifacts
+*.o
+pfs3fuse
+test_pfs3
+write_test
+
+# Test images
+*.hdf
